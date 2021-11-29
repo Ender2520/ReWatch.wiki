@@ -37,8 +37,11 @@ Focuses on controlling locations on the map and controlling the flow of the game
 Focuses on assisting the team in and out of fights.
 
 > Health: Medium
+
 > Damage: Low-Medium
+
 > Speed: Medium
+
 > Defensive: Low-Medium
 
-### Heroes each combine two classes (e.g. Damage | Tank). This will combine the properties of each class. Some heroes have the same clas twice which emphasizes the strengths of that class.
+### Heroes each combine two classes (e.g. Damage | Tank). This will combine the properties of each class. Some heroes have the same class twice which emphasizes the strengths of that class.
