@@ -1,4 +1,4 @@
-# ReWatch Hero Roles
+# ReWatch Hero Classes
 
 ***
 ## Agility
