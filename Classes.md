@@ -34,7 +34,7 @@ Focuses on taking the main portion of the damage and defending the rest of the t
 
 > Defensive: Medium-High
 
-# Control
+## Control
 Focuses on controlling locations on the map and controlling the flow of the game.
 
 > Health: Medium (200-250)
