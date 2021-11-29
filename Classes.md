@@ -45,7 +45,7 @@ Focuses on controlling locations on the map and controlling the flow of the game
 
 > Defensive: Medium
 
-# Aid
+## Aid
 Focuses on assisting the team in and out of fights.
 
 > Health: Medium (200-250)
@@ -56,4 +56,4 @@ Focuses on assisting the team in and out of fights.
 
 > Defensive: Low-Medium
 
-### Heroes each combine two classes (e.g. Damage | Tank). This will combine the properties of each class. Some heroes have the same class twice which emphasizes the strengths of that class.
+*Every hero combines two classes (e.g. Damage | Tank). This will combine the properties of each class. However, some heroes have the same class twice which emphasizes the strengths of that class.*
