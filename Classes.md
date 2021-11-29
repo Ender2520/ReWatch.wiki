@@ -4,55 +4,55 @@
 ## Agility
 Focuses on speed and quick attacks at the cost of low health and defensive ability.
 
-> Health: Low-Medium
+> Health: Low-Medium (150-200)
 
-> Damage: Medium
+> Damage: Medium (60-80)
 
-> Speed: High
+> Speed: High (7-8m/s)
 
 > Defensive: Low
 
 ## Damage
 Focuses on dealing with the main portion of damage and an overall balanced class.
 
-> Health: Medium
+> Health: Medium (200-250)
 
-> Damage: High
+> Damage: High (100-120)
 
-> Speed: Medium
+> Speed: Medium (5-6m/s)
 
 > Defensive Low-Medium
 
 ## Tank
 Focuses on taking the main portion of the damage and defending the rest of the team.
 
-> Health: High
+> Health: High (300-350)
 
-> Damage: Medium
+> Damage: Medium (60-80)
 
-> Speed: Low-Medium
+> Speed: Low-Medium (4-5m/s)
 
 > Defensive: Medium-High
 
 # Control
 Focuses on controlling locations on the map and controlling the flow of the game.
 
-> Health: Medium
+> Health: Medium (200-250
 
-> Damage: Medium
+> Damage: Medium (60-80)
 
-> Speed: Medium
+> Speed: Medium (5-6m/s)
 
 > Defensive: Medium
 
 # Aid
 Focuses on assisting the team in and out of fights.
 
-> Health: Medium
+> Health: Medium (200-250)
 
-> Damage: Low-Medium
+> Damage: Low-Medium (40-60)
 
-> Speed: Medium
+> Speed: Medium (5-6m/s)
 
 > Defensive: Low-Medium
 
