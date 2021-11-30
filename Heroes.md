@@ -10,12 +10,14 @@ Swordsman from (LOCATION).
 
 > Health: 150/50
 
+> Shield Cost: 100c
+
 > Speed: 6.5 m/s
 
 ### **Primary Weapon**
 **Longblade Katana**
 
-> Damage: 80/swing
+> Damage: 80
 
 ### **Ability 1**
 **Groundbreaker**
@@ -24,6 +26,19 @@ When contacting the ground after using this ability, enemies within a short radi
 > Cost: 200c
 
 > Cooldown: 12.0s
-Asdwad
 
+> Damage: 40
 
+> Radius: 4.0m
+
+> Stun Duration: 1.0s
+
+### **Ability 2**
+**Return**
+Throw your katana straight forward that returns to you after a certain amount of time or after contacting a wall.
+
+> Cost: 250c
+
+> Cooldown: 5.0s
+
+> Damage: 60
