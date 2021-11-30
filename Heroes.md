@@ -14,6 +14,12 @@ Swordsman from (LOCATION).
 
 > Speed: 6.5 m/s
 
+### **Passive**
+**Adrenaline**
+When below 50% of your maximum health, receive a slight speed boost.
+
+> Speed Boost: +10%
+
 ### **Primary Weapon**
 **Longblade Katana**
 
