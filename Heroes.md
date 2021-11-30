@@ -42,3 +42,17 @@ Throw your katana straight forward that returns to you after a certain amount of
 > Cooldown: 5.0s
 
 > Damage: 60
+
+### **Ultimate**
+**Ultimate Instincts**
+Charge up a large amount of power that when fully charged, move very quickly towards the nearest player within LOS, repeat that until there are no more people within LOS.
+
+> Cost: 105u
+
+> Damage: 240
+
+> Charge Duration: 2.0s
+
+> Max Distance: 30m
+
+> Damage: 60
