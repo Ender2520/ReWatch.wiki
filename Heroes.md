@@ -60,5 +60,3 @@ Charge up a large amount of power that when fully charged, move very quickly tow
 > Charge Duration: 2.0s
 
 > Max Distance: 30m
-
-> Damage: 60
