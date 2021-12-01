@@ -23,7 +23,7 @@ Focuses on dealing with the main portion of damage and an overall balanced class
 
 > Defensive Low-Medium
 
-## Tank
+## Heavy
 Focuses on taking the main portion of the damage and defending the rest of the team.
 
 > Health: High (300-350)
@@ -56,4 +56,4 @@ Focuses on assisting the team in and out of fights.
 
 > Defensive: Low-Medium
 
-*Every hero combines two classes (e.g. Damage | Tank). This will combine the properties of each class. However, some heroes have the same class twice which emphasizes the strengths of that class.*
+*Every hero combines two classes (e.g. Damage | Heavy). This will combine the properties of each class. However, some heroes have the same class twice which emphasizes the strengths of that class.*
