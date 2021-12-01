@@ -62,3 +62,83 @@ Charge up a large amount of power that when fully charged, move very quickly tow
 > Stun Duration: 1.5s
 
 > Max Range: 25m
+
+***
+## *Brawler*
+description TBD
+
+**Classes**: Heavy | Damage
+
+### **Base Stats**
+
+> Health: 200/75
+
+> Shield Cost: 250c
+
+> Speed: 5.0 m/s
+
+### **Passive**
+**Challenger**
+When fighting a player, over time, damage dealt towards that player will increase.
+
+> Maximum Damage Boost: +20%
+
+> Fight Duration: 20.0s
+
+### **Primary Weapon**
+**Jab**
+
+> Damage: 80
+
+### **Secondary**
+**Cross Block*
+Block damage from most incoming sources.
+
+> Cost: 200c
+
+> Cooldown: 1.0s
+
+> Health: 100
+
+> Movement Debuff: -80%
+
+### **Ability 1**
+**Lunge**
+Lunge forwards and deal large damage to enemies in the way.
+
+> Cost: 200c
+
+> Cooldown: 8.0s
+
+> Damage: 100
+
+> Range: 2.5m
+
+### **Ability 2**
+**Stun Punch**
+A large punch in front of you that knocks back and stuns enemies temporarily.
+
+> Cost: 300c
+
+> Cooldown: 15.0s
+
+> Damage: 30
+
+> Stun Duration: 2.0s
+
+> Knockback: Medium
+
+TBD
+### **Ultimate**
+**Ultimate Instincts**
+Charge up a large amount of power that when fully charged, move very quickly towards the nearest player within LOS, repeat that until there are no more people within LOS.
+
+> Cost: 105u
+
+> Damage: 200
+
+> Charge Duration: 2.0s
+
+> Stun Duration: 1.5s
+
+> Max Range: 25m
