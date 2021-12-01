@@ -1,8 +1,8 @@
 # ReWatch Heroes
 
 ***
-## (NAME)
-Swordsman from (LOCATION).
+## Shiju
+description TBD
 
 **Classes**: Agility | Damage
 
@@ -10,7 +10,7 @@ Swordsman from (LOCATION).
 
 > Health: 150/50
 
-> Shield Cost: 100c
+> Shield Cost: 150c
 
 > Speed: 6.5 m/s
 
@@ -35,19 +35,19 @@ When contacting the ground after using this ability, enemies within a short radi
 
 > Damage: 40
 
-> Radius: 4.0m
+> Radius: 5.0m
 
 > Stun Duration: 1.0s
 
 ### **Ability 2**
-**Return**
+**Expel**
 Throw your katana straight forward that returns to you after a certain amount of time or after contacting a wall.
 
 > Cost: 250c
 
-> Cooldown: 5.0s
+> Cooldown: 4.0s
 
-> Damage: 60
+> Damage: 50
 
 ### **Ultimate**
 **Ultimate Instincts**
@@ -55,8 +55,10 @@ Charge up a large amount of power that when fully charged, move very quickly tow
 
 > Cost: 105u
 
-> Damage: 240
+> Damage: 200
 
 > Charge Duration: 2.0s
 
-> Max Distance: 30m
+> Stun Duration: 1.5s
+
+> Max Range: 25m
